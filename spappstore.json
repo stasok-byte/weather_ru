@@ -6,13 +6,13 @@
     {
       "id": "0x000000D3",
       "name": "Weather",
-      "version": "0.1.7",
-      "versionCode": 8,
-      "summary": "Точное смещение ARM-патча",
+      "version": "0.1.8",
+      "versionCode": 9,
+      "summary": "Точный переход ARM b.w (18 байт)",
       "author": "stasok-byte",
-      "url": "packages/0x000000D3-0.1.7.zip",
+      "url": "packages/0x000000D3-0.1.8.zip",
       "size": 2389967,
-      "sha256": "41caa6a5be3348ef4dce5980cef0ac3f30318428347cf9453f0ada7e7a3606f1",
+      "sha256": "488bf47d3e2f1ae83cb22c23de43d005f178d21f269028e711f71bafa243cfca",
       "ihu": [
         "3.2"
       ]
