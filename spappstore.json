@@ -6,13 +6,13 @@
     {
       "id": "0x000000D3",
       "name": "Weather",
-      "version": "0.1.6",
-      "versionCode": 7,
-      "summary": "Исправлен запуск фоновой службы",
+      "version": "0.1.7",
+      "versionCode": 8,
+      "summary": "Точное смещение ARM-патча",
       "author": "stasok-byte",
-      "url": "packages/0x000000D3-0.1.6.zip",
+      "url": "packages/0x000000D3-0.1.7.zip",
       "size": 2389967,
-      "sha256": "a7e735d8150e08b234b76423ca64f46c6dfe916f5c91dce1030a53acc5706590",
+      "sha256": "41caa6a5be3348ef4dce5980cef0ac3f30318428347cf9453f0ada7e7a3606f1",
       "ihu": [
         "3.2"
       ]
