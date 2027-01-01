@@ -6,13 +6,13 @@
     {
       "id": "0x000000D3",
       "name": "Погода",
-      "version": "0.1.9",
-      "versionCode": 10,
-      "summary": "Русский интерфейс, клавиатура и города РБ/РФ",
+      "version": "0.2.0",
+      "versionCode": 11,
+      "summary": "Полный перевод 2748 городов РБ и РФ + GPS-подписей",
       "author": "stasok-byte",
-      "url": "packages/0x000000D3-0.1.9.zip",
-      "size": 2389732,
-      "sha256": "87be88a0503db10d185ced7bd8fe55e984434c1ddf16b5bc80be16652b01ab5b",
+      "url": "packages/0x000000D3-0.2.0.zip",
+      "size": 2435029,
+      "sha256": "d4d07e260aa6d70fc5d317450dca909ddf96e7aa50a3b566a05abf272f22d76e",
       "ihu": [
         "3.2"
       ]
