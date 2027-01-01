@@ -5,14 +5,14 @@
   "apps": [
     {
       "id": "0x000000D3",
-      "name": "Weather",
-      "version": "0.1.8",
-      "versionCode": 9,
-      "summary": "Точный переход ARM b.w (18 байт)",
+      "name": "Погода",
+      "version": "0.1.9",
+      "versionCode": 10,
+      "summary": "Русский интерфейс, клавиатура и города РБ/РФ",
       "author": "stasok-byte",
-      "url": "packages/0x000000D3-0.1.8.zip",
-      "size": 2389967,
-      "sha256": "488bf47d3e2f1ae83cb22c23de43d005f178d21f269028e711f71bafa243cfca",
+      "url": "packages/0x000000D3-0.1.9.zip",
+      "size": 2389732,
+      "sha256": "87be88a0503db10d185ced7bd8fe55e984434c1ddf16b5bc80be16652b01ab5b",
       "ihu": [
         "3.2"
       ]
