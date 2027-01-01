@@ -6,13 +6,13 @@
     {
       "id": "0x000000D3",
       "name": "Weather",
-      "version": "0.1.5",
-      "versionCode": 6,
-      "summary": "Погода на русском с выводом статуса в малой плитке",
+      "version": "0.1.6",
+      "versionCode": 7,
+      "summary": "Исправлен запуск фоновой службы",
       "author": "stasok-byte",
-      "url": "packages/0x000000D3-0.1.5.zip",
-      "size": 2389965,
-      "sha256": "459d2616a6447cecd3365858587d4064c21f832f42d71ad417dec4b8eead3f0d",
+      "url": "packages/0x000000D3-0.1.6.zip",
+      "size": 2389967,
+      "sha256": "a7e735d8150e08b234b76423ca64f46c6dfe916f5c91dce1030a53acc5706590",
       "ihu": [
         "3.2"
       ]
