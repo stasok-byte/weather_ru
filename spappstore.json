@@ -1,0 +1,21 @@
+{
+  "format": 1,
+  "name": "Sensus Weather RU",
+  "discoverable": true,
+  "apps": [
+    {
+      "id": "0x000000D3",
+      "name": "Weather",
+      "version": "0.1.5",
+      "versionCode": 6,
+      "summary": "Погода на русском с выводом статуса в малой плитке",
+      "author": "stasok-byte",
+      "url": "packages/0x000000D3-0.1.5.zip",
+      "size": 2389965,
+      "sha256": "459d2616a6447cecd3365858587d4064c21f832f42d71ad417dec4b8eead3f0d",
+      "ihu": [
+        "3.2"
+      ]
+    }
+  ]
+}
